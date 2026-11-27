@@ -3,51 +3,218 @@
 </p>
 
 <h1 align="center">Roccoweb</h1>
-<p align="center"><em>Sitio portafolio de Rocco Rodríguez — Director de Fotografía, AMC</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/estado-en%20desarrollo-EB5939" alt="estado: en desarrollo">
-  <img src="https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-1E1E1E" alt="stack">
-  <img src="https://img.shields.io/badge/hosting-HostGator%20(FTP%20manual)-5D5D63" alt="hosting">
+  <em>Portfolio website for Rocco Rodríguez — Director of Photography, AMC</em><br>
+  <em>Sitio portafolio de Rocco Rodríguez — Director de Fotografía, AMC</em>
+</p>
+
+<p align="center">
+  <a href="https://roccorodriguez.tv"><img src="https://img.shields.io/badge/live-roccorodriguez.tv-EB5939?style=for-the-badge" alt="Live site"></a>
+  <img src="https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-1E1E1E?style=for-the-badge" alt="Stack">
+  <img src="https://img.shields.io/badge/languages-EN%20%7C%20ES-5D5D63?style=for-the-badge" alt="Languages">
+  <img src="https://img.shields.io/badge/build-none-2E7D32?style=for-the-badge" alt="No build step">
+</p>
+
+<p align="center">
+  <a href="#-english">🇬🇧 English</a> &nbsp;·&nbsp; <a href="#-español">🇲🇽 Español</a>
 </p>
 
 ---
 
+# 🇬🇧 English
+
+## Table of contents
+
+- [About the project](#about-the-project)
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Project structure](#project-structure)
+- [Running locally](#running-locally)
+- [Roadmap](#roadmap)
+- [Contact](#contact)
+- [Deployment](#deployment)
+- [Credits](#credits)
+
+## About the project
+
+**Roccoweb** is the portfolio website of **Rocco Rodríguez**, a Director of Photography (DP) and member of the **AMC** (Mexican Society of Cinematographers), based in Mexico City.
+
+The site showcases two bodies of work:
+
+| 🎬 Narrative | 📺 Commercials |
+|---|---|
+| Series such as *Monarca* and *El Rey*, plus independent feature films. | Campaigns for Doritos, Volkswagen, Powerade, Bimbo, Amex, Nescafé and more. |
+
+Every project has its own page with an embedded **Vimeo** video and technical notes about the camera and the shoot. The landing page is a **split screen** ("Narrative" / "Commercials") that sends visitors straight to the side of the work they came to see.
+
+## Features
+
+- 🎞️ **Split-screen entry** — one click to the Narrative or Commercials showreel.
+- 🗂️ **Filterable portfolio** — all projects in one grid, filtered by category (Isotope).
+- 📄 **29 project pages** — video + technical sheet for each one (19 commercial, 8 narrative, 2 personal).
+- 🌐 **Bilingual (EN / ES)** — language switch handled client-side with `i18n.js`.
+- 🔎 **SEO-ready** — canonical URLs, Open Graph / Twitter cards, `sitemap.xml` and `robots.txt`.
+- 📊 **Analytics** — Google Analytics 4 on every page.
+- ⚡ **Fast by default** — static files, Gzip compression and long-lived browser caching via `.htaccess`.
+- ✨ **Motion** — scroll-driven animations and smooth scrolling with GSAP.
+
+## Tech stack
+
+Static site — **no build step, no framework, no database**.
+
+| Layer | Technology |
+|---|---|
+| Markup | HTML5 |
+| Styling | CSS3, Bootstrap grid, custom `main.css` (base typography and colors) |
+| Scripting | Vanilla JavaScript |
+| Animation | GSAP (ScrollTrigger, ScrollSmoother, SplitText), Three.js / WebGL |
+| Sliders & layout | Swiper, Slick, Isotope, Magnific Popup |
+| Video | Vimeo embedded player |
+| Icons & fonts | Font Awesome, self-hosted web fonts |
+| Contact form | PHP (`assets/mail.php`) + AJAX (`ajax-form.js`) |
+| Server config | Apache `.htaccess` (compression, caching, optional HTTPS redirect) |
+| Analytics | Google Analytics 4 |
+
+## Project structure
+
+```
+Roccoweb/
+├── index.html               # Home — split-screen entry (Narrative / Commercials)
+├── narrative_home.html      # Narrative landing page
+├── commercial_home.html     # Commercials landing page
+├── roco_about-me.html       # About page
+├── roco_portfolio.html      # Full portfolio with category filters
+├── roco_contact.html        # Contact page
+├── Projects/                # One detail page per project (video + tech sheet)
+│   ├── commercial/          #   19 commercial projects
+│   ├── narrative/           #   8 narrative projects
+│   └── personal/            #   2 personal projects
+├── assets/
+│   ├── css/                 # Stylesheets (main.css = base typography & colors)
+│   ├── js/                  # GSAP, Swiper, Isotope, i18n.js, main.js, etc.
+│   ├── img/                 # Photography, logo, icons
+│   ├── fonts/               # Self-hosted fonts
+│   └── mail.php             # Contact form handler
+├── _archivo_sin_usar/       # Retired files, kept for reference (not part of the live site)
+├── .htaccess                # Compression, caching, HTTPS redirect (commented out)
+├── robots.txt               # Crawler rules
+└── sitemap.xml              # Sitemap for search engines
+```
+
+## Running locally
+
+Since it is plain static HTML, you can open any `.html` file directly in the browser. To make paths and JavaScript behave like production, use a simple local server instead:
+
+```bash
+cd Roccoweb
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>.
+
+## Roadmap
+
+- [x] **Phase 0** — Navigation rewired, single contact email across the site, template leftovers removed.
+- [x] **Phase 1** — Split-screen home ("Narrative" / "Commercials").
+- [x] **Phase 2** — Bio text, project thumbnails, social links, EN / ES switch, SEO and analytics.
+- [x] **Pre-launch cleanup** — Broken links fixed, unused files archived, public phone number removed.
+- [ ] **Phase 3** — Final polish, performance review and launch.
+
+## Contact
+
+- **Email:** info@roccorodriguez.tv
+
+## Deployment
+
+Updates are tested locally and then published manually. There is no automated pipeline (CI/CD).
+
+## Credits
+
+- **Cinematography & direction:** Rocco Rodríguez, AMC
+- **Design & development:** Rodrigo — [rmqz.mx](https://rmqz.mx)
+
+---
+
+# 🇲🇽 Español
+
+## Tabla de contenido
+
+- [Sobre el proyecto](#sobre-el-proyecto)
+- [Características](#características)
+- [Tecnologías](#tecnologías)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Cómo verlo en local](#cómo-verlo-en-local)
+- [Hoja de ruta](#hoja-de-ruta)
+- [Contacto](#contacto)
+- [Despliegue](#despliegue)
+- [Créditos](#créditos)
+
 ## Sobre el proyecto
 
-Sitio portafolio para **Rocco Rodríguez**, director de fotografía (DP) y miembro de la AMC, con base en la Ciudad de México. Reúne trabajo comercial (Doritos, Volkswagen, Powerade, Bimbo, Amex, entre otros) y trabajo narrativo (series como *Monarca* y *El Rey*, además de proyectos de cine independiente), presentando cada proyecto con su video de Vimeo y notas técnicas de cámara y rodaje.
+**Roccoweb** es el sitio portafolio de **Rocco Rodríguez**, Director de Fotografía (DP) y miembro de la **AMC** (Asociación Mexicana de Cinefotógrafos), con base en la Ciudad de México.
 
-**Estado actual:** en desarrollo activo.
+El sitio reúne dos vertientes de su trabajo:
 
-- ✅ **Fase 0** — navegación reconectada, un solo teléfono/correo en todo el sitio, limpieza de restos de la plantilla original (título incorrecto, oficinas falsas, carrito de compras, archivos duplicados).
-- 🚧 **Fase 1** — pantalla de entrada dividida ("Narrative" / "Commercials") como nuevo home. Conviven por ahora dos versiones para comparar: `index.html` (fondo con fotografías) e `index2.html` (fondo con video de Vimeo).
-- ⏳ **Fase 2** — contenido pendiente: premios reales, biografía, logos de clientes, un solo idioma, SEO.
-- ⏳ **Fase 3** — pulido final, revisión de rendimiento y publicación.
+| 🎬 Narrativo | 📺 Comercial |
+|---|---|
+| Series como *Monarca* y *El Rey*, además de largometrajes independientes. | Campañas para Doritos, Volkswagen, Powerade, Bimbo, Amex, Nescafé y más. |
+
+Cada proyecto tiene su propia página con el video de **Vimeo** incrustado y notas técnicas de cámara y rodaje. La página de entrada es una **pantalla dividida** ("Narrative" / "Commercials") que lleva al visitante directo al lado del trabajo que quiere ver.
+
+## Características
+
+- 🎞️ **Entrada en pantalla dividida** — un clic para ir a lo Narrativo o a lo Comercial.
+- 🗂️ **Portafolio filtrable** — todos los proyectos en una sola cuadrícula, filtrados por categoría (Isotope).
+- 📄 **29 páginas de proyecto** — video y ficha técnica de cada uno (19 comerciales, 8 narrativos, 2 personales).
+- 🌐 **Bilingüe (EN / ES)** — cambio de idioma del lado del cliente con `i18n.js`.
+- 🔎 **Listo para SEO** — URLs canónicas, Open Graph / Twitter cards, `sitemap.xml` y `robots.txt`.
+- 📊 **Analítica** — Google Analytics 4 en todas las páginas.
+- ⚡ **Rápido de origen** — archivos estáticos, compresión Gzip y caché de larga duración con `.htaccess`.
+- ✨ **Movimiento** — animaciones con scroll y desplazamiento suave con GSAP.
+
+## Tecnologías
+
+Sitio estático — **sin build, sin framework, sin base de datos**.
+
+| Capa | Tecnología |
+|---|---|
+| Marcado | HTML5 |
+| Estilos | CSS3, rejilla de Bootstrap, `main.css` propio (tipografía y colores base) |
+| Scripts | JavaScript puro (vanilla) |
+| Animación | GSAP (ScrollTrigger, ScrollSmoother, SplitText), Three.js / WebGL |
+| Carruseles y layout | Swiper, Slick, Isotope, Magnific Popup |
+| Video | Reproductor incrustado de Vimeo |
+| Íconos y fuentes | Font Awesome, tipografías autohospedadas |
+| Formulario de contacto | PHP (`assets/mail.php`) + AJAX (`ajax-form.js`) |
+| Configuración del servidor | Apache `.htaccess` (compresión, caché, redirección HTTPS opcional) |
+| Analítica | Google Analytics 4 |
 
 ## Estructura del proyecto
 
 ```
 Roccoweb/
-├── index.html              # Home (versión actual, fondo con fotos)
-├── index2.html             # Home alterno (fondo con video de Vimeo) — en prueba
-├── narrative_home.html     # Home del lado "Narrative" (aún sin diferenciar del template base)
-├── commercial_home.html    # Home del lado "Commercials" (aún sin diferenciar del template base)
-├── roco_about-me.html      # Página "About"
-├── roco_portfolio.html     # Portafolio completo, con filtros por categoría
-├── roco_contact.html       # Página de contacto
+├── index.html               # Home — entrada en pantalla dividida (Narrative / Commercials)
+├── narrative_home.html      # Página de inicio del lado Narrativo
+├── commercial_home.html     # Página de inicio del lado Comercial
+├── roco_about-me.html       # Página "About"
+├── roco_portfolio.html      # Portafolio completo con filtros por categoría
+├── roco_contact.html        # Página de contacto
 ├── Projects/                # Una página de detalle por proyecto (video + ficha técnica)
+│   ├── commercial/          #   19 proyectos comerciales
+│   ├── narrative/           #   8 proyectos narrativos
+│   └── personal/            #   2 proyectos personales
 ├── assets/
-│   ├── css/                 # Estilos (incluye main.css con la tipografía y colores base)
-│   ├── js/                  # GSAP, Swiper, Slick, Isotope, etc.
-│   ├── img/                  # Fotografía, logo, íconos
-│   └── fonts/                 # Tipografías autohospedadas
-├── temp/                    # Páginas de la plantilla original sin usar (referencia, no es parte del sitio en vivo)
-└── _archivo_sin_usar/       # Archivos duplicados de la plantilla, retirados del sitio pero conservados
+│   ├── css/                 # Hojas de estilo (main.css = tipografía y colores base)
+│   ├── js/                  # GSAP, Swiper, Isotope, i18n.js, main.js, etc.
+│   ├── img/                 # Fotografía, logo, íconos
+│   ├── fonts/               # Tipografías autohospedadas
+│   └── mail.php             # Procesa el formulario de contacto
+├── _archivo_sin_usar/       # Archivos retirados, conservados como referencia (no forman parte del sitio)
+├── .htaccess                # Compresión, caché, redirección HTTPS (comentada)
+├── robots.txt               # Reglas para buscadores
+└── sitemap.xml              # Mapa del sitio para buscadores
 ```
-
-## Tecnología
-
-HTML, CSS y JavaScript estático — sin build ni framework. Parte de una plantilla comercial de agencia creativa (Themepure) que se ha ido personalizando página por página con el contenido real de Rocco. Usa GSAP, Swiper, Slick e Isotope para animaciones, carruseles y los filtros del portafolio, y el reproductor de Vimeo para los videos embebidos de cada proyecto.
 
 ## Cómo verlo en local
 
@@ -58,21 +225,25 @@ cd Roccoweb
 python3 -m http.server 8000
 ```
 
-y abrir `http://localhost:8000` en el navegador.
+y abrir <http://localhost:8000>.
 
-## Contacto publicado en el sitio
+## Hoja de ruta
 
-- **Teléfono:** +52 55 3515 9210
+- [x] **Fase 0** — Navegación reconectada, un solo correo de contacto en todo el sitio, limpieza de restos de la plantilla.
+- [x] **Fase 1** — Home de pantalla dividida ("Narrative" / "Commercials").
+- [x] **Fase 2** — Biografía, miniaturas de proyectos, redes sociales, cambio EN / ES, SEO y analítica.
+- [x] **Limpieza previa al lanzamiento** — Enlaces corregidos, archivos sin uso archivados, teléfono público eliminado.
+- [ ] **Fase 3** — Pulido final, revisión de rendimiento y publicación.
+
+## Contacto
+
 - **Correo:** info@roccorodriguez.tv
-
-*(Unificado en todas las páginas. Pendiente confirmar con Rocco si el teléfono se mantiene público por temas de privacidad.)*
 
 ## Despliegue
 
-Publicación manual por FTP a HostGator. No hay integración automática (CI/CD): cada actualización se prueba en local y se sube a mano.
+Los cambios se prueban en local y luego se publican manualmente. No hay un flujo automatizado (CI/CD).
 
 ## Créditos
 
-- **Desarrollo y personalización:** Rodrigo
 - **Fotografía y dirección:** Rocco Rodríguez, AMC
-- **Base de plantilla original:** Themepure
+- **Diseño y desarrollo:** Rodrigo — [rmqz.mx](https://rmqz.mx)
