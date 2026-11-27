@@ -301,18 +301,21 @@
                         </div>
                         <div class="col-xl-7">
                            <div class="cn-contactform-wrap">
-                              <form id="contact-form" action="assets/mail.php" method="post">
+                              <form id="contact-form" action="https://api.web3forms.com/submit" method="post">
+                                 <input type="hidden" name="access_key" value="fed6ed74-fee0-48b2-ae3a-7daaf5b88850">
+                                 <input type="hidden" name="subject" value="New contact from roccorodriguez.tv">
+                                 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
                                  <div class="cn-contactform-input mb-25">
                                     <label>Name</label>
-                                    <input name="name" type="text" placeholder="Your Name">
+                                    <input name="name" type="text" placeholder="Your Name" required>
                                  </div>
                                  <div class="cn-contactform-input mb-25">
                                     <label>Email</label>
-                                    <input name="email" type="text" placeholder="Your@email.com">
+                                    <input name="email" type="email" placeholder="Your@email.com" required>
                                  </div>
                                  <div class="cn-contactform-input mb-25">
                                     <label>Message</label>
-                                    <textarea name="message" placeholder="Tell Us About Your Project"></textarea>
+                                    <textarea name="message" placeholder="Tell Us About Your Project" required></textarea>
                                  </div>
                                  <div class="cn-contactform-btn">
                                     <button class="tp-btn-black-md w-100" type="submit">Send Message</button>

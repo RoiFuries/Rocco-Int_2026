@@ -54,6 +54,7 @@ Every project has its own page with an embedded **Vimeo** video and technical no
 - 🗂️ **Filterable portfolio** — all projects in one grid, filtered by category (Isotope).
 - 📄 **29 project pages** — video + technical sheet for each one (19 commercial, 8 narrative, 2 personal).
 - 🌐 **Bilingual (EN / ES)** — language switch handled client-side with `i18n.js`.
+- ✉️ **Working contact form** — messages are delivered by email through [Web3Forms](https://web3forms.com), with no server-side code and a built-in spam filter.
 - 🔎 **SEO-ready** — canonical URLs, Open Graph / Twitter cards, `sitemap.xml` and `robots.txt`.
 - 📊 **Analytics** — Google Analytics 4 on every page.
 - ⚡ **Fast by default** — static files, Gzip compression and long-lived browser caching via `.htaccess`.
@@ -72,7 +73,7 @@ Static site — **no build step, no framework, no database**.
 | Sliders & layout | Swiper, Slick, Isotope, Magnific Popup |
 | Video | Vimeo embedded player |
 | Icons & fonts | Font Awesome, self-hosted web fonts |
-| Contact form | PHP (`assets/mail.php`) + AJAX (`ajax-form.js`) |
+| Contact form | Web3Forms API + AJAX (`ajax-form.js`) |
 | Server config | Apache `.htaccess` (compression, caching, optional HTTPS redirect) |
 | Analytics | Google Analytics 4 |
 
@@ -95,7 +96,6 @@ Roccoweb/
 │   ├── js/                  # GSAP, Swiper, Isotope, i18n.js, main.js, etc.
 │   ├── img/                 # Photography, logo, icons
 │   ├── fonts/               # Self-hosted fonts
-│   └── mail.php             # Contact form handler
 ├── _archivo_sin_usar/       # Retired files, kept for reference (not part of the live site)
 ├── .htaccess                # Compression, caching, HTTPS redirect (commented out)
 ├── robots.txt               # Crawler rules
@@ -168,6 +168,7 @@ Cada proyecto tiene su propia página con el video de **Vimeo** incrustado y not
 - 🗂️ **Portafolio filtrable** — todos los proyectos en una sola cuadrícula, filtrados por categoría (Isotope).
 - 📄 **29 páginas de proyecto** — video y ficha técnica de cada uno (19 comerciales, 8 narrativos, 2 personales).
 - 🌐 **Bilingüe (EN / ES)** — cambio de idioma del lado del cliente con `i18n.js`.
+- ✉️ **Formulario de contacto funcional** — los mensajes llegan por correo mediante [Web3Forms](https://web3forms.com), sin código de servidor y con filtro anti-spam.
 - 🔎 **Listo para SEO** — URLs canónicas, Open Graph / Twitter cards, `sitemap.xml` y `robots.txt`.
 - 📊 **Analítica** — Google Analytics 4 en todas las páginas.
 - ⚡ **Rápido de origen** — archivos estáticos, compresión Gzip y caché de larga duración con `.htaccess`.
@@ -186,7 +187,7 @@ Sitio estático — **sin build, sin framework, sin base de datos**.
 | Carruseles y layout | Swiper, Slick, Isotope, Magnific Popup |
 | Video | Reproductor incrustado de Vimeo |
 | Íconos y fuentes | Font Awesome, tipografías autohospedadas |
-| Formulario de contacto | PHP (`assets/mail.php`) + AJAX (`ajax-form.js`) |
+| Formulario de contacto | API de Web3Forms + AJAX (`ajax-form.js`) |
 | Configuración del servidor | Apache `.htaccess` (compresión, caché, redirección HTTPS opcional) |
 | Analítica | Google Analytics 4 |
 
@@ -209,7 +210,6 @@ Roccoweb/
 │   ├── js/                  # GSAP, Swiper, Isotope, i18n.js, main.js, etc.
 │   ├── img/                 # Fotografía, logo, íconos
 │   ├── fonts/               # Tipografías autohospedadas
-│   └── mail.php             # Procesa el formulario de contacto
 ├── _archivo_sin_usar/       # Archivos retirados, conservados como referencia (no forman parte del sitio)
 ├── .htaccess                # Compresión, caché, redirección HTTPS (comentada)
 ├── robots.txt               # Reglas para buscadores

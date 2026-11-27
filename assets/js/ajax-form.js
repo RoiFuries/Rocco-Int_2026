@@ -1,48 +1,36 @@
-$(function() {
-
-	// Get the form.
+// Contact form -> Web3Forms (https://web3forms.com)
+$(function () {
 	var form = $('#contact-form');
-
-	// Get the messages div.
 	var formMessages = $('.ajax-response');
 
-	// Set up an event listener for the contact form.
-	$(form).submit(function(e) {
-		// Stop the browser from submitting the form.
+	form.on('submit', function (e) {
 		e.preventDefault();
 
-		// Serialize the form data.
-		var formData = $(form).serialize();
+		var button = form.find('button[type="submit"]');
+		button.prop('disabled', true);
 
-		// Submit the form using AJAX.
 		$.ajax({
 			type: 'POST',
-			url: $(form).attr('action'),
-			data: formData
+			url: form.attr('action'),
+			data: form.serialize(),
+			dataType: 'json'
 		})
-		.done(function(response) {
-			// Make sure that the formMessages div has the 'success' class.
-			$(formMessages).removeClass('error');
-			$(formMessages).addClass('success');
-
-			// Set the message text.
-			$(formMessages).text(response);
-
-			// Clear the form.
-			$('#contact-form input,#contact-form textarea').val('');
-		})
-		.fail(function(data) {
-			// Make sure that the formMessages div has the 'error' class.
-			$(formMessages).removeClass('success');
-			$(formMessages).addClass('error');
-
-			// Set the message text.
-			if (data.responseText !== '') {
-				$(formMessages).text(data.responseText);
+		.done(function (res) {
+			if (res && res.success) {
+				formMessages.removeClass('error').addClass('success')
+					.text('Thank you! Your message has been sent.');
+				form.find('input[type="text"], input[type="email"], textarea').val('');
 			} else {
-				$(formMessages).text('Oops! An error occured and your message could not be sent.');
+				formMessages.removeClass('success').addClass('error')
+					.text((res && res.message) || 'Oops! Your message could not be sent.');
 			}
+		})
+		.fail(function () {
+			formMessages.removeClass('success').addClass('error')
+				.text('Oops! An error occurred and your message could not be sent.');
+		})
+		.always(function () {
+			button.prop('disabled', false);
 		});
 	});
-
 });
