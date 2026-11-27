@@ -3577,20 +3577,33 @@ function tp_settings_append($x){
 	let isDark = is_dark_mode_active()? 'active' : '';
 	let isLight = !is_dark_mode_active()? 'active' : '';
 	let isChecked = is_dark_mode_active()? 'checked="true"' : '';
+	var I18N = window.roccoI18n || { lang: 'en', t: function (x) { return x; }, set: function () {} };
+	let isEs = I18N.lang === 'es';
+	let langChecked = isEs ? 'checked="true"' : '';
     $x == true ? dark = 'd-block' : dark = 'd-none';
     var settings_html = `<div class="tp-theme-settings-area transition-3">
     <div class="tp-theme-wrapper">
        <div class="tp-theme-header text-center">
-          <h4 class="tp-theme-header-title">Liko Mode Settings</h4>
+          <h4 class="tp-theme-header-title">${I18N.t('Settings')}</h4>
        </div>
 
        <!--  MODE SETTINGS -->
        <div class="tp-theme-dir mb-20">
           <label class="tp-theme-dir-main" for="tp-dir-toggler">
-             <span class="tp-theme-dir-rtl ${isDark}">Dark</span>
+             <span class="tp-theme-dir-rtl ${isDark}">${I18N.t('Dark')}</span>
                 <input type="checkbox" id="tp-dir-toggler" ${isChecked}>
                 <i class="tp-theme-dir-slide"></i>
-             <span class="tp-theme-dir-ltr ${isLight}">Light</span>
+             <span class="tp-theme-dir-ltr ${isLight}">${I18N.t('Light')}</span>
+          </label>
+       </div>
+
+       <!--  LANGUAGE -->
+       <div class="tp-theme-dir tp-theme-lang mb-20">
+          <label class="tp-theme-dir-main" for="tp-lang-toggler">
+             <span class="tp-theme-dir-rtl ${isEs ? 'active' : ''}">ES</span>
+                <input type="checkbox" id="tp-lang-toggler" ${langChecked}>
+                <i class="tp-theme-dir-slide"></i>
+             <span class="tp-theme-dir-ltr ${!isEs ? 'active' : ''}">EN</span>
           </label>
        </div>
 
@@ -3630,10 +3643,17 @@ function is_dark_mode_active(){
 
 $(document).on('click', '#tp-dir-toggler', function(){
 	if($('html').hasClass('liko-dark-active')){
-        $('html').removeClass('liko-dark-active')
+        $('html').removeClass('liko-dark-active');
+        try { localStorage.setItem('rocco_dark', '0'); } catch (e) {}
     }else{
-        $('html').addClass('liko-dark-active')
+        $('html').addClass('liko-dark-active');
+        try { localStorage.setItem('rocco_dark', '1'); } catch (e) {}
     }
+})
+
+// language switch (EN / ES): saves the choice and reloads so titles re-animate in the new language
+$(document).on('change', '#tp-lang-toggler', function(){
+	if (window.roccoI18n) { window.roccoI18n.set(this.checked ? 'es' : 'en'); }
 })
 
 

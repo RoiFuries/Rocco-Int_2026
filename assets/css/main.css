@@ -1136,6 +1136,12 @@ div.demo img {
 .tp-theme-dir #tp-dir-toggler:checked + i {
   right: calc(50% - 4px);
 }
+.tp-theme-dir #tp-lang-toggler {
+  display: none;
+}
+.tp-theme-dir #tp-lang-toggler:checked + i {
+  right: calc(50% - 4px);
+}
 .tp-theme-dir-slide {
   position: absolute;
   top: 50%;

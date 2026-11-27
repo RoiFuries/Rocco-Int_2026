@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/mail.php
+Disallow: /_archivo_sin_usar/
+
+Sitemap: https://roccorodriguez.tv/sitemap.xml
