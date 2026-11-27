@@ -3826,6 +3826,13 @@ div.demo img {
     font-size: 18px;
   }
 }
+.tpoffcanvas__text p {
+  max-width: 380px;
+  margin-left: auto;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--tp-text-body);
+}
 .tpoffcanvas__social-link {
   visibility: hidden;
   opacity: 0;
