@@ -51,6 +51,7 @@ Every project has its own page with an embedded **Vimeo** video and technical no
 ## Features
 
 - 🎞️ **Split-screen entry** — one click to the Narrative or Commercials showreel.
+- ▶️ **Reels** — each home has a Reel card with a looping video background; a click opens the full reel fullscreen. The landing page also has a "Watch Reel" button on each side.
 - 🗂️ **Filterable portfolio** — all projects in one grid, filtered by category (Isotope).
 - 📄 **29 project pages** — video + technical sheet for each one (19 commercial, 8 narrative, 2 personal).
 - 🌐 **Bilingual (EN / ES)** — language switch handled client-side with `i18n.js`.
@@ -165,6 +166,7 @@ Cada proyecto tiene su propia página con el video de **Vimeo** incrustado y not
 ## Características
 
 - 🎞️ **Entrada en pantalla dividida** — un clic para ir a lo Narrativo o a lo Comercial.
+- ▶️ **Reels** — cada home tiene una tarjeta Reel con video de fondo en bucle; al hacer clic se abre el reel completo en pantalla completa. La página de entrada también tiene un botón "Watch Reel" en cada lado.
 - 🗂️ **Portafolio filtrable** — todos los proyectos en una sola cuadrícula, filtrados por categoría (Isotope).
 - 📄 **29 páginas de proyecto** — video y ficha técnica de cada uno (19 comerciales, 8 narrativos, 2 personales).
 - 🌐 **Bilingüe (EN / ES)** — cambio de idioma del lado del cliente con `i18n.js`.
