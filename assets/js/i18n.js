@@ -53,6 +53,7 @@
     'View Work →': 'Ver trabajo →',
     'Watch Reel': 'Ver reel',
     'Two worlds, one eye': 'Dos mundos, una mirada',
+    'Showreel': 'Reel',
     'Serie': 'Serie',
     'Movie': 'Película',
     // portfolio
