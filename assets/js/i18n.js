@@ -51,6 +51,7 @@
     'Commercials': 'Comerciales',
     'Commercial': 'Comercial',
     'View Work →': 'Ver trabajo →',
+    'Watch Reel': 'Ver reel',
     'Two worlds, one eye': 'Dos mundos, una mirada',
     'Serie': 'Serie',
     'Movie': 'Película',

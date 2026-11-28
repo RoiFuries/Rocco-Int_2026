@@ -42,7 +42,13 @@
 			outline:none;
 			transition:flex .6s cubic-bezier(.19,1,.22,1);
 		}
-		.split-side:focus-visible{
+		.split-side__link{
+			position:absolute;
+			inset:0;
+			z-index:1;
+			outline:none;
+		}
+		.split-side__link:focus-visible{
 			outline:2px solid #EB5939;
 			outline-offset:-6px;
 		}
@@ -90,7 +96,68 @@
 			z-index:2;
 			padding:0 clamp(24px,6vw,80px) clamp(48px,8vw,100px);
 			max-width:640px;
+			pointer-events:none;
 		}
+		.split-side__actions{
+			display:flex;
+			align-items:center;
+			flex-wrap:wrap;
+			gap:14px 28px;
+		}
+		.split-side__actions > *{ pointer-events:auto; }
+		.split-side__reel{
+			display:inline-flex;
+			align-items:center;
+			gap:9px;
+			background:transparent;
+			border:1px solid rgba(245,247,245,.3);
+			border-radius:999px;
+			padding:7px 16px;
+			font-family:var(--tp-ff-syne);
+			font-size:12px;
+			letter-spacing:.08em;
+			text-transform:uppercase;
+			color:rgba(245,247,245,.75);
+			cursor:pointer;
+			transition:color .3s ease, border-color .3s ease, background-color .3s ease;
+		}
+		.split-side__reel:hover, .split-side__reel:focus-visible{
+			color:#F5F7F5;
+			border-color:#EB5939;
+			background-color:rgba(235,89,57,.18);
+			outline:none;
+		}
+		.reel-modal{
+			position:fixed;
+			inset:0;
+			z-index:100;
+			display:flex;
+			align-items:center;
+			justify-content:center;
+			padding:clamp(16px,5vw,64px);
+			background:rgba(0,0,0,.92);
+		}
+		.reel-modal[hidden]{ display:none; }
+		.reel-modal__frame{
+			position:relative;
+			width:min(100%, 1280px);
+			aspect-ratio:16/9;
+			background:#000;
+		}
+		.reel-modal__frame iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+		.reel-modal__close{
+			position:absolute;
+			top:14px;
+			right:20px;
+			background:none;
+			border:0;
+			color:#F5F7F5;
+			font-size:40px;
+			line-height:1;
+			cursor:pointer;
+			opacity:.8;
+		}
+		.reel-modal__close:hover, .reel-modal__close:focus-visible{ opacity:1; color:#EB5939; outline:none; }
 		.split-side__eyebrow{
 			font-family:var(--tp-ff-syne);
 			font-size:13px;
@@ -252,29 +319,43 @@
 
 	<div class="split-home">
 
-		<a class="split-side split-side--narrativa" href="narrative_home.html" aria-label="View narrative work: series and film">
+		<div class="split-side split-side--narrativa">
 			<div class="split-side__video-wrap">
-				<iframe src="https://player.vimeo.com/video/1162279312?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture" title="Narrative background video" tabindex="-1"></iframe>
+				<iframe src="https://player.vimeo.com/video/1250742790?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture" title="Narrative background video" tabindex="-1"></iframe>
 			</div>
 			<div class="split-side__overlay"></div>
+			<a class="split-side__link" href="narrative_home.html" aria-label="View narrative work: series and film"></a>
 			<div class="split-side__content">
 				<span class="split-side__eyebrow">01</span>
 				<h2 class="split-side__title">Narrative</h2>
-				<span class="split-side__cta">View Work →</span>
+				<div class="split-side__actions">
+					<a class="split-side__cta" href="narrative_home.html">View Work →</a>
+					<button type="button" class="split-side__reel" data-reel="1250742790" data-reel-title="Narrative reel">
+						<svg viewBox="0 0 10 12" width="9" height="11" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
+						<span>Watch Reel</span>
+					</button>
+				</div>
 			</div>
-		</a>
+		</div>
 
-		<a class="split-side split-side--comerciales" href="commercial_home.html" aria-label="View commercial work: advertising and brand">
+		<div class="split-side split-side--comerciales">
 			<div class="split-side__video-wrap">
-				<iframe src="https://player.vimeo.com/video/1158549613?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture" title="Commercials background video" tabindex="-1"></iframe>
+				<iframe src="https://player.vimeo.com/video/1250744191?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture" title="Commercials background video" tabindex="-1"></iframe>
 			</div>
 			<div class="split-side__overlay"></div>
+			<a class="split-side__link" href="commercial_home.html" aria-label="View commercial work: advertising and brand"></a>
 			<div class="split-side__content">
 				<span class="split-side__eyebrow">02</span>
 				<h2 class="split-side__title">Commercials</h2>
-				<span class="split-side__cta">View Work →</span>
+				<div class="split-side__actions">
+					<a class="split-side__cta" href="commercial_home.html">View Work →</a>
+					<button type="button" class="split-side__reel" data-reel="1250744191" data-reel-title="Commercial reel">
+						<svg viewBox="0 0 10 12" width="9" height="11" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
+						<span>Watch Reel</span>
+					</button>
+				</div>
 			</div>
-		</a>
+		</div>
 
 		<div class="split-home__divider"></div>
 
@@ -286,6 +367,40 @@
 		<a class="split-home__contact" href="./roco_portfolio.html">Portfolio</a>
 
 	</div>
+
+	<div class="reel-modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Reel" hidden>
+		<button type="button" class="reel-modal__close" id="reel-close" aria-label="Close">&times;</button>
+		<div class="reel-modal__frame"><iframe id="reel-frame" src="" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Reel"></iframe></div>
+	</div>
+
+	<script>
+	(function () {
+		var modal = document.getElementById('reel-modal');
+		var frame = document.getElementById('reel-frame');
+		var closeBtn = document.getElementById('reel-close');
+		var opener = null;
+		function open(btn) {
+			opener = btn;
+			frame.title = btn.getAttribute('data-reel-title') || 'Reel';
+			frame.src = 'https://player.vimeo.com/video/' + btn.getAttribute('data-reel') + '?autoplay=1&title=0&byline=0&portrait=0&app_id=58479';
+			modal.hidden = false;
+			document.body.style.overflow = 'hidden';
+			closeBtn.focus();
+		}
+		function close() {
+			modal.hidden = true;
+			frame.src = '';
+			document.body.style.overflow = '';
+			if (opener) opener.focus();
+		}
+		document.querySelectorAll('[data-reel]').forEach(function (b) {
+			b.addEventListener('click', function () { open(b); });
+		});
+		closeBtn.addEventListener('click', close);
+		modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+		document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(); });
+	})();
+	</script>
 
 	<script src="assets/js/i18n.js"></script>
 </body>
