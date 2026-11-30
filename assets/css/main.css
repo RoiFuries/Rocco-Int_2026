@@ -3193,8 +3193,9 @@ div.demo img {
 }
 
 .tp-offcanvas-logo img {
-  width: 85px;
-  height: 100%;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
 }
 .tp-offcanvas-area {
   position: fixed;
@@ -3799,8 +3800,9 @@ div.demo img {
   }
 }
 .tpoffcanvas__logo img {
-  width: 85px;
-  height: 100%;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
 }
 .tpoffcanvas__right-wrap {
   height: 100%;
@@ -6898,8 +6900,9 @@ body.tp-magic-cursor #magic-cursor {
 }
 
 .tp-header-logo img {
-  width: 85px;
-  height: 100%;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
 }
 .tp-header-area.header-sticky .container {
   max-width: 100%;
@@ -10144,8 +10147,9 @@ body.tp-magic-cursor #magic-cursor {
 }
 
 .tp-footer-2-widget-logo img {
-  width: 85px;
-  height: 100%;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
 }
 
 .tp-footer-dark .logo-2 {
@@ -27782,3 +27786,9 @@ tbody, td, tfoot, th, thead, tr {
 }
 
 /*# sourceMappingURL=main.css.map */
+
+.tp-header-10-logo img {
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+}

@@ -207,9 +207,10 @@
 			color:#EB5939;
 			border-color:#EB5939;
 		}
-		.split-home__divider{
+		.split-side--narrativa::after{
+			content:"";
 			position:absolute;
-			top:0; bottom:0; left:50%;
+			top:0; bottom:0; right:0;
 			width:1px;
 			background:rgba(245,247,245,.22);
 			z-index:3;
@@ -283,7 +284,7 @@
 			.split-side{ flex:1 1 50%; align-items:flex-end; }
 			.split-home:hover .split-side:not(:hover){ flex:1 1 50%; }
 			.split-home:hover .split-side:hover{ flex:1 1 50%; }
-			.split-home__divider{ left:0; right:0; top:50%; bottom:auto; height:1px; width:auto; }
+			.split-side--narrativa::after{ top:auto; left:0; right:0; bottom:0; width:auto; height:1px; }
 			.split-home__center{ top:16px; left:16px; max-width:180px; }
 			.split-side__content{ padding-bottom:clamp(32px,10vw,56px); }
 		}
@@ -356,8 +357,6 @@
 				</div>
 			</div>
 		</div>
-
-		<div class="split-home__divider"></div>
 
 		<div class="split-home__center">
 			<div class="split-home__brand"><span class="split-home__brand-name">Rocco Rodríguez</span><span class="split-home__brand-mark">AMC</span></div>
