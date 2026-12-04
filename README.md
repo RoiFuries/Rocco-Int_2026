@@ -51,10 +51,10 @@ Every project has its own page with an embedded **Vimeo** video and technical no
 ## Features
 
 - 🎞️ **Split-screen entry** — one click to the Narrative or Commercials showreel.
-- ▶️ **Reels** — each home has a Reel card with a looping video background; a click opens the full reel fullscreen. The landing page also has a "Watch Reel" button on each side.
+- ▶️ **Reels & video backgrounds** — the landing page has a "Watch Reel" button on each side. The Narrative home is a slider of 12 poster cards where the active slide plays its Vimeo video muted and looping in the background.
 - 🗂️ **Filterable portfolio** — all projects in one grid, filtered by category (Isotope).
-- 📄 **29 project pages** — video + technical sheet for each one (19 commercial, 8 narrative, 2 personal).
-- 🌐 **Bilingual (EN / ES)** — language switch handled client-side with `i18n.js`.
+- 📄 **31 project pages** — video + technical sheet for each one (19 commercial, 10 narrative, 2 personal). *Monarca S1* and *El Círculo* are placeholders until their Vimeo links and credits arrive.
+- 🌐 **Bilingual (EN / ES)** — an EN / ES button in the navbar (next to the menu button) switches the language client-side with `i18n.js`.
 - ✉️ **Working contact form** — messages are delivered by email through [Web3Forms](https://web3forms.com), with no server-side code and a built-in spam filter.
 - 🔎 **SEO-ready** — canonical URLs, Open Graph / Twitter cards, `sitemap.xml` and `robots.txt`.
 - 📊 **Analytics** — Google Analytics 4 on every page.
@@ -88,9 +88,10 @@ Roccoweb/
 ├── roco_about-me.html       # About page
 ├── roco_portfolio.html      # Full portfolio with category filters
 ├── roco_contact.html        # Contact page
+├── roco_portfolio_v*.html   # Animated portfolio variants under review (noindex, not linked from the menu)
 ├── Projects/                # One detail page per project (video + tech sheet)
 │   ├── commercial/          #   19 commercial projects
-│   ├── narrative/           #   8 narrative projects
+│   ├── narrative/           #   10 narrative projects
 │   └── personal/            #   2 personal projects
 ├── assets/
 │   ├── css/                 # Stylesheets (main.css = base typography & colors)
@@ -120,6 +121,7 @@ Then open <http://localhost:8000>.
 - [x] **Phase 1** — Split-screen home ("Narrative" / "Commercials").
 - [x] **Phase 2** — Bio text, project thumbnails, social links, EN / ES switch, SEO and analytics.
 - [x] **Pre-launch cleanup** — Broken links fixed, unused files archived, public phone number removed.
+- [x] **Portfolio animation study** — scroll/auto-motion variants (v2, v3, v8, v9, v10) prepared for the client to pick one.
 - [ ] **Phase 3** — Final polish, performance review and launch.
 
 ## Contact
@@ -166,10 +168,10 @@ Cada proyecto tiene su propia página con el video de **Vimeo** incrustado y not
 ## Características
 
 - 🎞️ **Entrada en pantalla dividida** — un clic para ir a lo Narrativo o a lo Comercial.
-- ▶️ **Reels** — cada home tiene una tarjeta Reel con video de fondo en bucle; al hacer clic se abre el reel completo en pantalla completa. La página de entrada también tiene un botón "Watch Reel" en cada lado.
+- ▶️ **Reels y video de fondo** — la página de entrada tiene un botón "Watch Reel" en cada lado. El home Narrativo es un slider de 12 tarjetas con pósters donde la diapositiva activa reproduce su video de Vimeo en mute y en bucle como fondo.
 - 🗂️ **Portafolio filtrable** — todos los proyectos en una sola cuadrícula, filtrados por categoría (Isotope).
-- 📄 **29 páginas de proyecto** — video y ficha técnica de cada uno (19 comerciales, 8 narrativos, 2 personales).
-- 🌐 **Bilingüe (EN / ES)** — cambio de idioma del lado del cliente con `i18n.js`.
+- 📄 **31 páginas de proyecto** — video y ficha técnica de cada uno (19 comerciales, 10 narrativos, 2 personales). *Monarca S1* y *El Círculo* son páginas provisionales hasta tener su link de Vimeo y créditos.
+- 🌐 **Bilingüe (EN / ES)** — un botón EN / ES en la barra (junto al botón del menú) cambia el idioma del lado del cliente con `i18n.js`.
 - ✉️ **Formulario de contacto funcional** — los mensajes llegan por correo mediante [Web3Forms](https://web3forms.com), sin código de servidor y con filtro anti-spam.
 - 🔎 **Listo para SEO** — URLs canónicas, Open Graph / Twitter cards, `sitemap.xml` y `robots.txt`.
 - 📊 **Analítica** — Google Analytics 4 en todas las páginas.
@@ -203,9 +205,10 @@ Roccoweb/
 ├── roco_about-me.html       # Página "About"
 ├── roco_portfolio.html      # Portafolio completo con filtros por categoría
 ├── roco_contact.html        # Página de contacto
+├── roco_portfolio_v*.html   # Variantes animadas del portafolio en revisión (noindex, sin enlace en el menú)
 ├── Projects/                # Una página de detalle por proyecto (video + ficha técnica)
 │   ├── commercial/          #   19 proyectos comerciales
-│   ├── narrative/           #   8 proyectos narrativos
+│   ├── narrative/           #   10 proyectos narrativos
 │   └── personal/            #   2 proyectos personales
 ├── assets/
 │   ├── css/                 # Hojas de estilo (main.css = tipografía y colores base)
@@ -235,6 +238,7 @@ y abrir <http://localhost:8000>.
 - [x] **Fase 1** — Home de pantalla dividida ("Narrative" / "Commercials").
 - [x] **Fase 2** — Biografía, miniaturas de proyectos, redes sociales, cambio EN / ES, SEO y analítica.
 - [x] **Limpieza previa al lanzamiento** — Enlaces corregidos, archivos sin uso archivados, teléfono público eliminado.
+- [x] **Estudio de animación del portafolio** — variantes con movimiento automático o por scroll (v2, v3, v8, v9, v10) para que el cliente elija una.
 - [ ] **Fase 3** — Pulido final, revisión de rendimiento y publicación.
 
 ## Contacto
