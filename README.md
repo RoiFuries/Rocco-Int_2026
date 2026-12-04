@@ -124,7 +124,7 @@ Then open <http://localhost:8000>.
 
 ## Contact
 
-- **Email:** info@roccorodriguez.tv
+- **Email:** roccorguezr@gmail.com
 
 ## Deployment
 
@@ -239,7 +239,7 @@ y abrir <http://localhost:8000>.
 
 ## Contacto
 
-- **Correo:** info@roccorodriguez.tv
+- **Correo:** roccorguezr@gmail.com
 
 ## Despliegue
 

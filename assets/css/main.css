@@ -14677,6 +14677,7 @@ body.tp-magic-cursor #magic-cursor {
 }
 .tp-project-5-2-thumb img {
   width: 100%;
+  height: auto;
 }
 .tp-project-5-2-category {
   position: absolute;

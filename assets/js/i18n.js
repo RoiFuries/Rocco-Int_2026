@@ -37,7 +37,7 @@
     'Have a project in mind?': '¿Tienes un proyecto en mente?',
     'Drop me a line.': 'Escríbeme.',
     'All rights reserved — 2027 ©': 'Todos los derechos reservados — 2027 ©',
-    'E: info@roccorodriguez.tv': 'C: info@roccorodriguez.tv',
+    'E: roccorguezr@gmail.com': 'C: roccorguezr@gmail.com',
     'Email:': 'Correo:',
     // project pages
     'Prev': 'Anterior',
@@ -116,6 +116,39 @@
       location.reload();
     }
   };
+
+
+  // ---- language switch in the navbar (next to the menu button) ----
+  function addLangSwitch() {
+    var st = document.createElement('style');
+    st.textContent =
+      '.rocco-lang{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:6px 4px;margin-right:22px;font:inherit;font-size:15px;font-weight:500;letter-spacing:.08em;cursor:pointer;color:inherit;line-height:1}' +
+      '.rocco-lang b{font-weight:600;opacity:1}.rocco-lang span{opacity:.45}.rocco-lang i{font-style:normal;opacity:.35}' +
+      '.rocco-lang:hover span{opacity:.8}' +
+      '.tp-inner-bar{display:flex;align-items:center;justify-content:flex-end}' +
+      '.tp-inner-bar .rocco-lang{color:var(--tp-common-black,#121212)}' +
+      '.liko-dark-active .tp-inner-bar .rocco-lang{color:#fff}' +
+      '.tp-header-6-menu-box .rocco-lang{color:#fff;margin-right:26px}' +
+      '.rocco-lang--fixed{position:fixed;top:22px;right:28px;z-index:60;color:#fff;margin:0;mix-blend-mode:difference}';
+    document.head.appendChild(st);
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'rocco-lang';
+    btn.setAttribute('aria-label', lang === 'es' ? 'Cambiar idioma a inglés' : 'Switch language to Spanish');
+    btn.innerHTML = (lang === 'en' ? '<b>EN</b>' : '<span>EN</span>') + '<i>/</i>' + (lang === 'es' ? '<b>ES</b>' : '<span>ES</span>');
+    btn.addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      window.roccoI18n.set(lang === 'es' ? 'en' : 'es');
+    });
+
+    var bar = document.querySelector('.tp-inner-bar');
+    var box = document.querySelector('.tp-header-6-menu-box');
+    if (bar) { bar.insertBefore(btn, bar.firstChild); }
+    else if (box) { box.insertBefore(btn, box.firstChild); }
+    else { btn.className += ' rocco-lang--fixed'; document.body.appendChild(btn); }
+  }
+  addLangSwitch();
 
   if (lang === 'es') {
     root.setAttribute('lang', 'es');

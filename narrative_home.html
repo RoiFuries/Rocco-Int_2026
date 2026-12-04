@@ -42,6 +42,16 @@
 		gtag('js', new Date());
 		gtag('config', 'G-F1PNBPYV8D');
 	</script>
+	<style>
+		.slide-video-bg{ position:relative; overflow:hidden; background-color:#000; background-image:none !important; }
+		.slide-video-bg__poster{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:blur(28px) brightness(.55); transform:scale(1.15); pointer-events:none; }
+		.slide-video-bg__video{ position:absolute; inset:0; overflow:hidden; pointer-events:none; opacity:0; transition:opacity .8s ease; }
+		.slide-video-bg__video.is-ready{ opacity:1; }
+		.slide-video-bg__video iframe{ position:absolute; top:50%; left:50%; width:max(100%, 177.78vh); height:max(100%, 56.25vw); transform:translate(-50%,-50%); border:0; }
+		.slide-video-bg__shade{ position:absolute; inset:0; background:linear-gradient(to top, rgba(18,18,18,.7) 0%, rgba(18,18,18,.2) 50%, rgba(18,18,18,.08) 100%); pointer-events:none; }
+		.slide-video-bg .tp-portfolio-11-slider-content{ position:relative; z-index:2; }
+		.tp-portfolio-11-slider-nav-content-wrap{ display:none; }
+	</style>
 </head>
 
 <body id="body" class="tp-smooth-scroll">
@@ -121,14 +131,14 @@
 		<div class="tp-offcanvas-2-right-inner d-flex flex-column justify-content-between h-100">
 			 <div class="tpoffcanvas__right-info">
 				<div class="tpoffcanvas__tel">
-				   <a href="mailto:info@roccorodriguez.tv">Rocco Rodriguez</a>
+				   <a href="mailto:roccorguezr@gmail.com">Rocco Rodriguez</a>
 				</div>
 				<div class="tpoffcanvas__text mb-15 mt-10">
 				   <p>I'm Rocco, a cinematographer and AMC member based in Mexico City. I tell stories through light, for brands, series and films.</p>
 				</div>
 				<div class="tpoffcanvas__mail">
-				   <a href="mailto:info@roccorodriguez.tv">
-						info@roccorodriguez.tv</a>
+				   <a href="mailto:roccorguezr@gmail.com">
+						roccorguezr@gmail.com</a>
 				</div>
 				
 			 </div>
@@ -216,10 +226,13 @@
 			<div class="tp-portfolio-11-slider-wrap p-relative">
 
 				<div class="tp-portfolio-11-slider-active">
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/02_Narrative/01_Quebranto.jpg">
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/1_Quebranto.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="1107588894"></div>
+						<div class="slide-video-bg__shade"></div>
 						<div class="tp-portfolio-11-slider-content">
 							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/narrative/rocco_movie_05_Quebranto.html">
+								<a href="Projects/narrative/rocco_movie_05_Quebranto.html" aria-label="Quebranto">
 									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -227,64 +240,192 @@
 								</a>
 							</div>
 							<span class="tp-portfolio-11-slider-subtitle"><br> Serie</span>
-							 <!-- ojo quitar este pedo en los comerciales -->
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_05_Quebranto.html">Quebranto <br></a></h3>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_05_Quebranto.html">Quebranto</a></h3>
 						</div>
 					</div>
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/02_Narrative/02_Ljpg.jpg">
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/2_TequieroYMeDuele.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="1102836310"></div>
+						<div class="slide-video-bg__shade"></div>
 						<div class="tp-portfolio-11-slider-content">
 							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html">
-									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-									</svg>
-								</a>
-							</div>
-							<span class="tp-portfolio-11-slider-subtitle"> <br> Serie</span>
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html">Te quiero<br>y me duele </a></h3>
-						</div>
-					</div>
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/02_Narrative/03_L.jpg">
-						<div class="tp-portfolio-11-slider-content">
-							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html">
+								<a href="Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html" aria-label="Te quiero y me duele">
 									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 									</svg>
 								</a>
 							</div>
-							<span class="tp-portfolio-11-slider-subtitle"> <br> Pelicula </span>
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html">Menendez<br>El día del señor</a></h3>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Serie</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html">Te quiero<br>y me duele</a></h3>
 						</div>
 					</div>
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/02_Narrative/04_L.jpg">
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/3_Mendez.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="476346845"></div>
+						<div class="slide-video-bg__shade"></div>
 						<div class="tp-portfolio-11-slider-content">
 							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html">
+								<a href="Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html" aria-label="Méndez, el día del señor">
 									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 									</svg>
 								</a>
 							</div>
-							<span class="tp-portfolio-11-slider-subtitle"> <br> Película </span>
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html">Cuando<br>Los Amos Duermen</a></h3>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Película</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html">Méndez<br>El día del señor</a></h3>
 						</div>
 					</div>
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/02_Narrative/05_L.jpg">
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/4_CuandoLosAmos.jpeg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="1102827758"></div>
+						<div class="slide-video-bg__shade"></div>
 						<div class="tp-portfolio-11-slider-content">
 							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/narrative/rocco_movie_06_LoboMorirMatando.html">
+								<a href="Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html" aria-label="Cuando los amos duermen">
 									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 									</svg>
 								</a>
 							</div>
-							<span class="tp-portfolio-11-slider-subtitle"> <br> Serie</span>
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_06_LoboMorirMatando.html">Lobo Morir  <br> Matando</a></h3>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Película</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html">Cuando<br>los amos duermen</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/5_LoboMorirMatando.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="1222890674"></div>
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/rocco_movie_06_LoboMorirMatando.html" aria-label="Lobo morir matando">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Serie</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_06_LoboMorirMatando.html">Lobo morir<br>matando</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/6_Dis.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="171338560"></div>
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/rocco_movie_03_Dis.html" aria-label="Dis">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Película</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_03_Dis.html">Dis</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/7_Harmfulwords.jpeg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="1222898965"></div>
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/rocco_movie_07_Harmfulwords.html" aria-label="Harmful Words">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Cortometraje</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_07_Harmfulwords.html">Harmful<br>Words</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/8_YoQuieroYoPuedo.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="311538763"></div>
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/../personal/rocco_personal_02_YoQuieroYoPuedo.html" aria-label="Yo quiero, yo puedo">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Cortometraje</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/../personal/rocco_personal_02_YoQuieroYoPuedo.html">Yo quiero,<br>yo puedo</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/9_Cynthia.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="497313480"></div>
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/../personal/rocco_personal_01_Cynthia.html" aria-label="Cynthia Buttenkleeper">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Fashion film</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/../personal/rocco_personal_01_Cynthia.html">Cynthia<br>Buttenkleeper</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/10_El-Rey.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__video" data-vimeo="1225113744"></div>
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/rocco_movie_09_ElReyVienteFernandez.html" aria-label="El Rey, Vicente Fernández">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Serie</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_09_ElReyVienteFernandez.html">El Rey,<br>Vicente Fernández</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/11_monarca.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/rocco_movie_10_Monarca.html" aria-label="Monarca S1">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Serie</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_10_Monarca.html">Monarca S1</a></h3>
+						</div>
+					</div>
+					<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+						<img class="slide-video-bg__poster" src="assets/img/02_Narrative/12_Circulo.jpg" alt="" aria-hidden="true">
+						<div class="slide-video-bg__shade"></div>
+						<div class="tp-portfolio-11-slider-content">
+							<div class="tp-portfolio-11-slider-link">
+								<a href="Projects/narrative/rocco_movie_11_ElCirculo.html" aria-label="El Círculo">
+									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</a>
+							</div>
+							<span class="tp-portfolio-11-slider-subtitle"><br> Serie</span>
+							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/narrative/rocco_movie_11_ElCirculo.html">El Círculo</a></h3>
 						</div>
 					</div>
 				</div>
@@ -301,7 +442,7 @@
 					<div class="tp-portfolio-11-slider-nav-active d-none d-lg-block">
 						<div class="tp-portfolio-11-slider-nav-item p-relative">
 							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/02_Narrative/01_Quebranto_sm.jpg" alt="Quebranto">
+								<img loading="lazy" src="assets/img/02_Narrative/1_Quebranto.jpg" alt="Quebranto">
 							</div>
 							<div class="tp-portfolio-11-slider-nav-content-wrap">
 								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
@@ -317,15 +458,15 @@
 
 						<div class="tp-portfolio-11-slider-nav-item p-relative">
 							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/02_Narrative/02_s.jpg" alt="Te quiero y me duele">
+								<img loading="lazy" src="assets/img/02_Narrative/2_TequieroYMeDuele.jpg" alt="Te quiero y me duele">
 							</div>
 							<div class="tp-portfolio-11-slider-nav-content-wrap">
 								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
 									<div class="tp-portfolio-11-slider-nav-year">
 									</div>
 									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle"> Serie</span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html">Te quiero y me duele </a></h4>
+										<span class="tp-portfolio-11-slider-nav-subtittle">Serie</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html">Te quiero y me duele</a></h4>
 									</div>
 								</div>
 							</div>
@@ -333,15 +474,15 @@
 
 						<div class="tp-portfolio-11-slider-nav-item p-relative">
 							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/02_Narrative/03_s.jpg" alt="Menéndez: El día del señor">
+								<img loading="lazy" src="assets/img/02_Narrative/3_Mendez.jpg" alt="Méndez, el día del señor">
 							</div>
 							<div class="tp-portfolio-11-slider-nav-content-wrap">
 								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
 									<div class="tp-portfolio-11-slider-nav-year">
 									</div>
 									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle">Movie </span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html">Menendez el día del señor </a></h4>
+										<span class="tp-portfolio-11-slider-nav-subtittle">Película</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html">Méndez, el día del señor</a></h4>
 									</div>
 								</div>
 							</div>
@@ -349,14 +490,14 @@
 
 						<div class="tp-portfolio-11-slider-nav-item p-relative">
 							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/02_Narrative/04_s.jpg" alt="Cuando los amos duermen">
+								<img loading="lazy" src="assets/img/02_Narrative/4_CuandoLosAmos.jpeg" alt="Cuando los amos duermen">
 							</div>
 							<div class="tp-portfolio-11-slider-nav-content-wrap">
 								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
 									<div class="tp-portfolio-11-slider-nav-year">
 									</div>
 									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle">Movie</span>
+										<span class="tp-portfolio-11-slider-nav-subtittle">Película</span>
 										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html">Cuando los amos duermen</a></h4>
 									</div>
 								</div>
@@ -365,7 +506,7 @@
 
 						<div class="tp-portfolio-11-slider-nav-item p-relative">
 							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/02_Narrative/05_s.jpg" alt="Lobo, morir matando">
+								<img loading="lazy" src="assets/img/02_Narrative/5_LoboMorirMatando.jpg" alt="Lobo morir matando">
 							</div>
 							<div class="tp-portfolio-11-slider-nav-content-wrap">
 								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
@@ -373,13 +514,124 @@
 									</div>
 									<div class="tp-portfolio-11-slider-nav-tittle-box">
 										<span class="tp-portfolio-11-slider-nav-subtittle">Serie</span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_06_LoboMorirMatando.html">Lobo Morir Matando</a></h4>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_06_LoboMorirMatando.html">Lobo morir matando</a></h4>
 									</div>
 								</div>
 							</div>
 						</div>
 
-						
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/6_Dis.jpg" alt="Dis">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Película</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_03_Dis.html">Dis</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/7_Harmfulwords.jpeg" alt="Harmful Words">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Cortometraje</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_07_Harmfulwords.html">Harmful Words</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/8_YoQuieroYoPuedo.jpg" alt="Yo quiero, yo puedo">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Cortometraje</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/../personal/rocco_personal_02_YoQuieroYoPuedo.html">Yo quiero, yo puedo</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/9_Cynthia.jpg" alt="Cynthia Buttenkleeper">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Fashion film</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/../personal/rocco_personal_01_Cynthia.html">Cynthia Buttenkleeper</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/10_El-Rey.jpg" alt="El Rey, Vicente Fernández">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Serie</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_09_ElReyVienteFernandez.html">El Rey, Vicente Fernández</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/11_monarca.jpg" alt="Monarca S1">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Serie</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_10_Monarca.html">Monarca S1</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-nav-item p-relative">
+							<div class="tp-portfolio-11-slider-nav-thumb">
+								<img loading="lazy" src="assets/img/02_Narrative/12_Circulo.jpg" alt="El Círculo">
+							</div>
+							<div class="tp-portfolio-11-slider-nav-content-wrap">
+								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+									<div class="tp-portfolio-11-slider-nav-year">
+									</div>
+									<div class="tp-portfolio-11-slider-nav-tittle-box">
+										<span class="tp-portfolio-11-slider-nav-subtittle">Serie</span>
+										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/narrative/rocco_movie_11_ElCirculo.html">El Círculo</a></h4>
+									</div>
+								</div>
+							</div>
+						</div>
+
 					</div>
 				</div>
 			</div>
@@ -419,6 +671,41 @@
    <script src="assets/js/i18n.js"></script>
    <script src="assets/js/main.js"></script>
    <script src="assets/js/tp-cursor.js"></script>
+   <script src="https://player.vimeo.com/api/player.js"></script>
+   <script>
+	/* Video de fondo: solo el slide activo carga su Vimeo (muteado, loop, autoplay, desde el segundo START) */
+	(function(){
+		var START=5;
+		function load(el){
+			var f=document.createElement('iframe');
+			f.src='https://player.vimeo.com/video/'+el.getAttribute('data-vimeo')+'?background=1&autoplay=1&loop=1&muted=1&app_id=58479';
+			f.allow='autoplay; fullscreen; picture-in-picture'; f.title='Background video'; f.tabIndex=-1;
+			el.appendChild(f);
+			if(!window.Vimeo){ f.onload=function(){ el.classList.add('is-ready'); }; return; }
+			var p=new Vimeo.Player(f), jumped=false;
+			function kick(){ p.setMuted(true).catch(function(){}); p.setCurrentTime(START).catch(function(){}); p.play().catch(function(){}); }
+			p.ready().then(kick).catch(function(){ el.classList.add('is-ready'); });
+			p.on('play',function(){ el.classList.add('is-ready'); });
+			p.on('timeupdate',function(d){
+				if(d.seconds<START-0.5 && d.duration>START+1){ p.setCurrentTime(START).catch(function(){}); }
+			});
+			p.on('pause',function(){ if(el.firstChild) p.play().catch(function(){}); });
+			el._player=p;
+		}
+		function sync(){
+			var $slider=$('.tp-portfolio-11-slider-active');
+			var cur=$slider.slick('slickCurrentSlide');
+			$slider.find('.slick-slide:not(.slick-cloned) .slide-video-bg__video').each(function(){
+				var el=this, slide=$(el).closest('.slick-slide');
+				var on=slide.attr('data-slick-index')==cur;
+				if(on && !el.firstChild){ load(el); }
+				else if(!on && el.firstChild){ el.classList.remove('is-ready'); el._player=null; el.innerHTML=''; }
+			});
+		}
+		$(function(){ var $s=$('.tp-portfolio-11-slider-active'); $s.on('afterChange',sync); setTimeout(sync,300); });
+	})();
+	</script>
+
 
 </body>
 
