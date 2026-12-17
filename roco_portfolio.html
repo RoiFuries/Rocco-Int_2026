@@ -6,12 +6,12 @@
    <meta http-equiv="x-ua-compatible" content="ie=edge">
    <title>Portfolio – Rocco Rodríguez, Director of Photography</title>
 	<meta name="description" content="Portfolio of Rocco Rodríguez, Director of Photography (AMC) in Mexico City: commercial, narrative and personal projects.">
-	<link rel="canonical" href="https://roccorodriguez.tv/roco_portfolio.html">
 	<meta name="robots" content="index, follow">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Rocco Rodríguez">
 	<meta property="og:title" content="Portfolio – Rocco Rodríguez, Director of Photography">
 	<meta property="og:description" content="Portfolio of Rocco Rodríguez, Director of Photography (AMC) in Mexico City: commercial, narrative and personal projects.">
+	<link rel="canonical" href="https://roccorodriguez.tv/roco_portfolio.html">
 	<meta property="og:url" content="https://roccorodriguez.tv/roco_portfolio.html">
 	<meta property="og:image" content="https://roccorodriguez.tv/assets/img/projects/01_Commercial/01_commercial.jpg">
 	<meta property="og:locale" content="en_US">
@@ -42,6 +42,89 @@
 		gtag('js', new Date());
 		gtag('config', 'G-F1PNBPYV8D');
 	</script>
+<style>
+.pv{ --gap:24px; }
+.pv-stage{ position:relative; overflow:hidden; }
+.pv-card{ position:relative; display:block; overflow:hidden; background:#111; flex:none; }
+.pv-card img{ display:block; width:100%; height:100%; object-fit:cover; transition:transform .6s ease, filter .6s ease; }
+.pv-card:hover img{ transform:scale(1.06); }
+.pv-cap{ position:absolute; left:0; right:0; bottom:0; padding:50px 20px 18px; color:#fff; background:linear-gradient(to top,rgba(0,0,0,.8),rgba(0,0,0,0)); opacity:0; transform:translateY(8px); transition:opacity .35s, transform .35s; pointer-events:none; }
+.pv-card:hover .pv-cap{ opacity:1; transform:none; }
+.pv-cap small{ display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase; opacity:.7; }
+.pv-cap strong{ display:block; font-size:20px; font-weight:500; line-height:1.2; }
+@media (hover:none){ .pv-cap{ opacity:1; transform:none; } }
+.pv-now a, .pv-title a{ color:inherit; text-decoration:none; pointer-events:auto; background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat; transition:background-size .35s; }
+.pv-now a:hover, .pv-title a:hover{ background-size:100% 1px; }
+
+.pv-v2 .pv-stage{ height:min(2250px,212vh); display:grid; grid-template-columns:repeat(3,1fr); gap:var(--gap); -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent); mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent); }
+.pv-v2 .pv-col{ display:flex; flex-direction:column; gap:var(--gap); animation:pvUp var(--dur,60s) linear infinite; will-change:transform; }
+.pv-v2 .pv-col.down{ animation-name:pvDown; }
+.pv-v2 .pv-card{ aspect-ratio:734/870; }
+.pv-v2 .pv-col:hover{ animation-play-state:paused; }
+@keyframes pvUp{ from{transform:translateY(0)} to{transform:translateY(calc(-50% - var(--gap)/2))} }
+@keyframes pvDown{ from{transform:translateY(calc(-50% - var(--gap)/2))} to{transform:translateY(0)} }
+@media (max-width:991px){ .pv-v2 .pv-stage{ grid-template-columns:repeat(2,1fr);} .pv-v2 .pv-col:nth-child(3){display:none;} }
+@media (prefers-reduced-motion:reduce){ .pv-v2 .pv-col{animation:none;} .pv-v2 .pv-stage{height:auto;mask-image:none;-webkit-mask-image:none;} }
+</style>
+<style>.portfolio-filter a {
+  color: #5D5D63;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 13px;
+  text-transform: uppercase;
+  margin: 0px 21px;
+  position: relative;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+@media (max-width: 767px) {
+  .portfolio-filter a {
+    margin: 0px 15px;
+    margin-bottom: 20px;
+  }
+}
+.portfolio-filter a::after {
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  width: 0%;
+  content: "";
+  opacity: 0;
+  visibility: hidden;
+  background-color: var(--tp-common-black);
+  transition: 0.4s;
+}
+.portfolio-filter a:hover {
+  color: var(--tp-common-black);
+}
+.portfolio-filter a:hover::after {
+  opacity: 1;
+  visibility: visible;
+  width: 100%;
+}
+.portfolio-filter a.active {
+  color: var(--tp-common-black);
+}
+.portfolio-filter a.active::after {
+  opacity: 1;
+  visibility: visible;
+  width: 100%;
+}
+.liko-dark-active .portfolio-filter a::after {
+  background-color: var(--tp-common-white);
+}
+.liko-dark-active .portfolio-filter a {
+  color: rgba(245, 247, 245, 0.6);
+}
+.liko-dark-active .portfolio-filter a.active {
+  color: var(--tp-common-white);
+}
+.liko-dark-active .portfolio-filter a:hover {
+  color: var(--tp-common-white);
+}
+.liko-dark-active .portfolio-random-bg {
+.portfolio-filter a{display:inline-block;text-decoration:none;cursor:pointer;}</style>
 </head>
 
 <body id="body" class="tp-magic-cursor">
@@ -125,7 +208,7 @@
 
                <ul>
                   <li><a href="mailto:roccorguezr@gmail.com">roccorguezr@gmail.com</a></li>
-                  <li><a href="#">CDMX, México</a></li>
+                  <li><a href="https://www.google.com/maps/place/Ciudad+de+M%C3%A9xico,+CDMX" target="_blank" rel="noopener">CDMX, México</a></li>
                </ul>
             </div>
             <div class="tp-offcanvas-social">
@@ -254,484 +337,10 @@
                <div class="container container-1530">
                   <div class="row justify-content-center">
                      <div class="col-xl-8">
-                        <div class="portfolio-filter masonary-menu d-flex justify-content-center mb-60">
-                           <button data-filter="*" class="active"><span>SHOW ALL</span></button>
-                           <button data-filter=".add"><span>COMMERCIALS</span></button>
-                           <button data-filter=".movie"><span>NARRATIVE</span></button>
-                           <!-- <button data-filter=".still"><span>STILL</span></button>
-                           <button data-filter=".personal"><span>PERSONAL</span></button> -->
-                        </div>
+                        <div class="portfolio-filter masonary-menu d-flex justify-content-center mb-60"><a href="#" data-filter="*" class="active"><span>SHOW ALL</span></a><a href="#" data-filter=".add"><span>COMMERCIALS</span></a><a href="#" data-filter=".movie"><span>NARRATIVE</span></a></div>
                      </div>
                   </div>
-                  <div class="row grid">
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_17_Amex.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/16_commercial.jpg" alt="Amex">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Central Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Amex</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_05_Quebranto.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/05_narrative.jpg" alt="Quebranto">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Non Stop</span>
-                                 <h4 class="tp-project-5-2-title-sm">Quebranto</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div> 
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial//rocco_comercial_18_RAM.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/15_commercial.jpg" alt="RAM">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">New Brand</span>
-                                 <h4 class="tp-project-5-2-title-sm">RAM</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/01_narrative.jpg" alt="Menéndez: El día del señor">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                              <!--
-                                 <span class="tp-project-5-2-meta">2024</span>
-                              -->
-                                 <h4 class="tp-project-5-2-title-sm">Menendez el día del señor</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_02_Refil.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/02_commercial.jpg" alt="Refill">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">La Tuna</span>
-                                 <h4 class="tp-project-5-2-title-sm">Refill</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_06_LoboMorirMatando.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/06_narrative.jpg" alt="Lobo, morir matando">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Telemundo</span>
-                                 <h4 class="tp-project-5-2-title-sm">Lobo Morir Matando</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div> 
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_21_BanorteVa.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/17_commercial.jpg" alt="Banorte Va">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Whisky Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Banorte Va</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/personal/rocco_personal_01_Cynthia.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/03_Personal/01_personal.jpg" alt="Cynthia Buttenkleeper">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Personal</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta"></span>
-                                 <h4 class="tp-project-5-2-title-sm">Cynthia Buttenkleeper</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_01_VW_Vento.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/01_commercial.jpg" alt="VW Vento">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">My Home</span>
-                                 <h4 class="tp-project-5-2-title-sm">Vw Vento</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_03_LalaFresca.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="assets/img/projects/01_Commercial/03_commercial.jpg" alt="Lala Fresca">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Central Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Lala Fresca</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_19_soc.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/18_commercial.jpg" alt="SOC">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Central Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">SOC</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/19_commercial.jpg" alt="AXA Emprendedores">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Whisky Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Axa Emprendedores</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="assets/img/projects/02_Narrative/02_narrative.jpg" alt="Cuando los amos duermen">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Magno | Sula Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Cuando los amos duermen</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_04_Gayosso.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="assets/img/projects/01_Commercial/04_commercial.jpg" alt="Gayosso">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">My Home</span>
-                                 <h4 class="tp-project-5-2-title-sm">Gayosso </h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_05_Powerade.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/05_commercial.jpg" alt="Powerade">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">My Home</span>
-                                 <h4 class="tp-project-5-2-title-sm">Powerade</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_06_GrYaris.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/06_commercial.jpg" alt="GR Yaris">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta"></span>
-                                 <h4 class="tp-project-5-2-title-sm">Gr Yaris</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_03_Dis.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/03_narrative.jpg" alt="Dis">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">1921</span>
-                                 <h4 class="tp-project-5-2-title-sm">Dis</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div> 
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_07_Plata.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/07_commercial.jpg" alt="Plata">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Central Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Plata</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_08_Nescafe.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/08_commercial.jpg" alt="Nescafé">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Arbol Cine</span>
-                                 <h4 class="tp-project-5-2-title-sm">Nescafe</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_09_Bimbo.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/09_commercial.jpg" alt="Bimbo">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Gato</span>
-                                 <h4 class="tp-project-5-2-title-sm">Bimbo</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/personal/rocco_personal_02_YoQuieroYoPuedo.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/07_narrative.jpg" alt="Yo quiero yo puedo">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Personal</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">My Home</span>
-                                 <h4 class="tp-project-5-2-title-sm">Yo quiero yo puedo </h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_10_RedCola.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/10_commercial.jpg" alt="Red Cola Triquis">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">My Home</span>
-                                 <h4 class="tp-project-5-2-title-sm">Red Cola Triquis</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_11_PriceTravel.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/11_commercial.jpg" alt="Price Travel">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">My Home</span>
-                                 <h4 class="tp-project-5-2-title-sm">Price Travel</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_07_Harmfulwords.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/08_narrative.jpg" alt="Harmfulwords">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Whisky Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Harmfulwords</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_12_TiaRosa.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/12_commercial.jpg" alt="Tía Rosa">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Arbol Coine</span>
-                                 <h4 class="tp-project-5-2-title-sm">Tia Rosa</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/04_narrative.jpg" alt="Te quiero y me duele">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Narrative</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Btf Media</span>
-                                 <h4 class="tp-project-5-2-title-sm">Te quiero y me duele</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div> 
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_15_Lala100.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/13_commercial.jpg" alt="Lala 100">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Central Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">Lala 100</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item movie">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/narrative/rocco_movie_09_ElReyVienteFernandez.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/02_Narrative/09_narrative.jpg" alt="El Rey, Vicente Fernández">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Serie</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Caracol</span>
-                                 <h4 class="tp-project-5-2-title-sm">El Rey Viente Fernandez</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                     <div class="col-xl-4 col-lg-6 col-md-6 grid-item add">
-                        <div class="tp-project-5-2-thumb anim-zoomin-wrap mb-30 p-relative not-hide-cursor" data-cursor="View<br>Project">
-                           <a class="cursor-hide" href="./Projects/commercial/rocco_comercial_16_Amex.html">
-                              <span>
-                                 <img loading="lazy" width="734" height="870" class="anim-zoomin" src="./assets/img/projects/01_Commercial/14_commercial.jpg" alt="Amex">
-                              </span>
-                              <div class="tp-project-5-2-category tp_fade_anim">
-                                 <span>Commercial</span>
-                              </div>
-                              <div class="tp-project-5-2-content tp_fade_anim">
-                                 <span class="tp-project-5-2-meta">Fight Films</span>
-                                 <h4 class="tp-project-5-2-title-sm">AMEX</h4>
-                              </div>
-                           </a>
-                        </div>
-                     </div>
-                  </div>
+                  <div class="pv pv-v2"><div class="pv-stage" id="pv-stage"></div></div>
                   <!--
                   <div class="row">
                      <div class="col-xl-12">
@@ -822,7 +431,7 @@
                   <div class="row align-items-center">
                      <div class="col-xl-4 col-lg-5">
                         <div class="tp-copyright-2-left text-center text-lg-start">
-                           <p>All rights reserved — 2027 © <a href="#">RoiFuries</a></p>
+                           <p>All rights reserved — 2027 © <a href="https://www.rmqz.mx/" target="_blank" rel="noopener">RMQZ</a></p>
                         </div>
                      </div>
                      <div class="col-xl-8 col-lg-7">
@@ -874,6 +483,22 @@
    <script src="assets/js/tp-cursor.js"></script>
 
 
+<script>
+(function(){
+var ITEMS=[{"cat": "add", "href": "Projects/commercial/rocco_comercial_17_Amex.html", "img": "assets/img/projects/01_Commercial/16_commercial.jpg", "alt": "Amex", "meta": "Central Films"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_05_Quebranto.html", "img": "assets/img/projects/02_Narrative/05_narrative.jpg", "alt": "Quebranto", "meta": "Non Stop"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_18_RAM.html", "img": "assets/img/projects/01_Commercial/15_commercial.jpg", "alt": "RAM", "meta": "New Brand"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_01_Menendez_el_diaDel_senor.html", "img": "assets/img/projects/02_Narrative/01_narrative.jpg", "alt": "Menéndez: El día del señor", "meta": "2024"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_02_Refil.html", "img": "assets/img/projects/01_Commercial/02_commercial.jpg", "alt": "Refill", "meta": "La Tuna"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_06_LoboMorirMatando.html", "img": "assets/img/projects/02_Narrative/06_narrative.jpg", "alt": "Lobo, morir matando", "meta": "Telemundo"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_21_BanorteVa.html", "img": "assets/img/projects/01_Commercial/17_commercial.jpg", "alt": "Banorte Va", "meta": "Whisky Films"}, {"cat": "movie", "href": "Projects/personal/rocco_personal_01_Cynthia.html", "img": "assets/img/projects/03_Personal/01_personal.jpg", "alt": "Cynthia Buttenkleeper", "meta": ""}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_01_VW_Vento.html", "img": "assets/img/projects/01_Commercial/01_commercial.jpg", "alt": "VW Vento", "meta": "My Home"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_03_LalaFresca.html", "img": "assets/img/projects/01_Commercial/03_commercial.jpg", "alt": "Lala Fresca", "meta": "Central Films"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_19_soc.html", "img": "assets/img/projects/01_Commercial/18_commercial.jpg", "alt": "SOC", "meta": "Central Films"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_20_AxaEmprendedores.html", "img": "assets/img/projects/01_Commercial/19_commercial.jpg", "alt": "AXA Emprendedores", "meta": "Whisky Films"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_02_CuandoLosAmosDuermen.html", "img": "assets/img/projects/02_Narrative/02_narrative.jpg", "alt": "Cuando los amos duermen", "meta": "Magno | Sula Films"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_04_Gayosso.html", "img": "assets/img/projects/01_Commercial/04_commercial.jpg", "alt": "Gayosso", "meta": "My Home"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_05_Powerade.html", "img": "assets/img/projects/01_Commercial/05_commercial.jpg", "alt": "Powerade", "meta": "My Home"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_06_GrYaris.html", "img": "assets/img/projects/01_Commercial/06_commercial.jpg", "alt": "GR Yaris", "meta": ""}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_03_Dis.html", "img": "assets/img/projects/02_Narrative/03_narrative.jpg", "alt": "Dis", "meta": "1921"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_07_Plata.html", "img": "assets/img/projects/01_Commercial/07_commercial.jpg", "alt": "Plata", "meta": "Central Films"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_08_Nescafe.html", "img": "assets/img/projects/01_Commercial/08_commercial.jpg", "alt": "Nescafé", "meta": "Arbol Cine"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_09_Bimbo.html", "img": "assets/img/projects/01_Commercial/09_commercial.jpg", "alt": "Bimbo", "meta": "Gato"}, {"cat": "movie", "href": "Projects/personal/rocco_personal_02_YoQuieroYoPuedo.html", "img": "assets/img/projects/02_Narrative/07_narrative.jpg", "alt": "Yo quiero yo puedo", "meta": "My Home"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_10_RedCola.html", "img": "assets/img/projects/01_Commercial/10_commercial.jpg", "alt": "Red Cola Triquis", "meta": "My Home"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_11_PriceTravel.html", "img": "assets/img/projects/01_Commercial/11_commercial.jpg", "alt": "Price Travel", "meta": "My Home"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_07_Harmfulwords.html", "img": "assets/img/projects/02_Narrative/08_narrative.jpg", "alt": "Harmfulwords", "meta": "Whisky Films"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_12_TiaRosa.html", "img": "assets/img/projects/01_Commercial/12_commercial.jpg", "alt": "Tía Rosa", "meta": "Arbol Coine"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_04_TeQuieroYMeDuele.html", "img": "assets/img/projects/02_Narrative/04_narrative.jpg", "alt": "Te quiero y me duele", "meta": "Btf Media"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_15_Lala100.html", "img": "assets/img/projects/01_Commercial/13_commercial.jpg", "alt": "Lala 100", "meta": "Central Films"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_09_ElReyVienteFernandez.html", "img": "assets/img/projects/02_Narrative/09_narrative.jpg", "alt": "El Rey, Vicente Fernández", "meta": "Caracol"}, {"cat": "add", "href": "Projects/commercial/rocco_comercial_16_Amex.html", "img": "assets/img/projects/01_Commercial/14_commercial.jpg", "alt": "Amex", "meta": "Fight Films"}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_10_Monarca.html", "img": "assets/img/02_Narrative/11_monarca.jpg", "alt": "Monarca S1", "meta": ""}, {"cat": "movie", "href": "Projects/narrative/rocco_movie_11_ElCirculo.html", "img": "assets/img/02_Narrative/12_Circulo.jpg", "alt": "El Círculo", "meta": ""}];
+function card(it,cls){ return '<a class="pv-card '+cls+'" href="'+it.href+'"><img loading="lazy" width="734" height="870" src="'+it.img+'" alt="'+it.alt+'"><span class="pv-cap"><small>'+(it.cat==='movie'?'Narrative':'Commercial')+(it.meta?' · '+it.meta:'')+'</small><strong>'+it.alt+'</strong></span></a>'; }
+var stage=document.getElementById('pv-stage'), filter='*';
+
+function build(list){ var n=3, cols=[[],[],[]]; list.forEach(function(it,i){cols[i%n].push(it);});
+ stage.innerHTML=cols.map(function(c,ci){ var h=c.map(function(it){return card(it,'');}).join(''); return '<div class="pv-col '+(ci%2?'up':'down')+'" style="--dur:'+(55+ci*9)+'s">'+h+h+'</div>'; }).join('');
+ /* columnas 1 y 3 bajan, la 2 sube */
+ stage.querySelectorAll('.pv-col').forEach(function(c,ci){ c.classList.toggle('down',ci%2===0); c.classList.toggle('up',ci%2!==0); }); }
+
+function render(){ var list=ITEMS.filter(function(i){return filter==='*'||('.'+i.cat)===filter;}); build(list); }
+document.querySelectorAll('.masonary-menu a').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); document.querySelectorAll('.masonary-menu a').forEach(function(x){x.classList.remove('active');}); b.classList.add('active'); filter=b.getAttribute('data-filter'); render(); }); });
+render();
+})();
+</script>
 </body>
 
 </html>

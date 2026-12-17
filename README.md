@@ -88,7 +88,6 @@ Roccoweb/
 ├── roco_about-me.html       # About page
 ├── roco_portfolio.html      # Full portfolio with category filters
 ├── roco_contact.html        # Contact page
-├── roco_portfolio_v*.html   # Animated portfolio variants under review (noindex, not linked from the menu)
 ├── Projects/                # One detail page per project (video + tech sheet)
 │   ├── commercial/          #   19 commercial projects
 │   ├── narrative/           #   10 narrative projects
@@ -205,7 +204,6 @@ Roccoweb/
 ├── roco_about-me.html       # Página "About"
 ├── roco_portfolio.html      # Portafolio completo con filtros por categoría
 ├── roco_contact.html        # Página de contacto
-├── roco_portfolio_v*.html   # Variantes animadas del portafolio en revisión (noindex, sin enlace en el menú)
 ├── Projects/                # Una página de detalle por proyecto (video + ficha técnica)
 │   ├── commercial/          #   19 proyectos comerciales
 │   ├── narrative/           #   10 proyectos narrativos

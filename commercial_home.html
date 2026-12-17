@@ -42,6 +42,15 @@
 		gtag('js', new Date());
 		gtag('config', 'G-F1PNBPYV8D');
 	</script>
+	<style>
+		.slide-video-bg{ position:relative; overflow:hidden; background-color:#000; background-image:none !important; }
+		.slide-video-bg__poster{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:blur(28px) brightness(.55); transform:scale(1.15); pointer-events:none; }
+		.slide-video-bg__video{ position:absolute; inset:0; overflow:hidden; pointer-events:none; opacity:0; transition:opacity .8s ease; }
+		.slide-video-bg__video.is-ready{ opacity:1; }
+		.slide-video-bg__video iframe{ position:absolute; top:50%; left:50%; width:max(100%, 177.78vh); height:max(100%, 56.25vw); transform:translate(-50%,-50%); border:0; }
+		.slide-video-bg__shade{ position:absolute; inset:0; background:linear-gradient(to top, rgba(18,18,18,.7) 0%, rgba(18,18,18,.2) 50%, rgba(18,18,18,.08) 100%); pointer-events:none; }
+		.slide-video-bg .tp-portfolio-11-slider-content{ position:relative; z-index:2; }
+	</style>
 </head>
 
 <body id="body" class="tp-smooth-scroll">
@@ -216,82 +225,176 @@
 			<div class="tp-portfolio-11-slider-wrap p-relative">
 
 				<div class="tp-portfolio-11-slider-active">
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/01_Comerciales/01_Home/01_Lala.jpg">
-						<div class="tp-portfolio-11-slider-content">
-							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/commercial/rocco_comercial_03_LalaFresca.html">
-									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-									</svg>
-								</a>
-							</div>
-							<!-- <span class="tp-portfolio-11-slider-subtitle">2024 <br> Comercial</span>-->
-							 <!-- ojo quitar este pedo en los comerciales -->
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_03_LalaFresca.html">Lala <br> Fresca</a></h3>
-						</div>
-					</div>
-					
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/01_Comerciales/01_Home/02_Yaris.jpg">
-						<div class="tp-portfolio-11-slider-content">
-							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/commercial/rocco_comercial_06_GrYaris.html">
-									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/06_RAM.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="1132951170"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_18_RAM.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-									</svg>
-								</a>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_18_RAM.html">RAM</a></h3>
 							</div>
-							<!--<span class="tp-portfolio-11-slider-subtitle">20232 <br> Serie</span> -->
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_06_GrYaris.html">Yaris <br> </a></h3>
 						</div>
-					</div>
-					
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/01_Comerciales/01_Home/03_Vw-Vento.jpg">
-						<div class="tp-portfolio-11-slider-content">
-							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/commercial/rocco_comercial_01_VW_Vento.html">
-									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-									</svg>
-								</a>
-							</div>
-							<!--<span class="tp-portfolio-11-slider-subtitle">2021 <br> Serie </span> -->
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_01_VW_Vento.html">VW Vento <br> </a></h3>
-						</div>
-					</div>
 
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/01_Comerciales/01_Home/04_Axa-Emprendedores.jpg">
-						<div class="tp-portfolio-11-slider-content">
-							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">
-									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-									</svg>
-								</a>
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/01_Lala.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="1071525583"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_03_LalaFresca.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_03_LalaFresca.html">Lala <br> Fresca</a></h3>
 							</div>
-							<!--<span class="tp-portfolio-11-slider-subtitle">2020 <br> Still </span> -->
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">AXA <br> Emprendedores</a></h3>
 						</div>
-					</div>
 
-					<div class="tp-portfolio-11-slider-bg pt-170 pb-150 d-flex align-items-end" data-background="assets/img/01_Comerciales/01_Home//05_Soc.jpg">
-						<div class="tp-portfolio-11-slider-content">
-							<div class="tp-portfolio-11-slider-link">
-								<a href="Projects/commercial/rocco_comercial_19_soc.html">
-									<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-										<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-										<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-									</svg>
-								</a>
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/projects/01_Commercial/11_commercial.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="839062459"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_11_PriceTravel.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_11_PriceTravel.html">Price <br> Travel</a></h3>
 							</div>
-							<!--<span class="tp-portfolio-11-slider-subtitle">2020 <br> Comercial</span> -->
-							<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_19_soc.html">Soc <br> </a></h3>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/02_Yaris.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="1050882474"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_06_GrYaris.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_06_GrYaris.html">GR <br> Yaris</a></h3>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/03_Vw-Vento.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="394639940"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_01_VW_Vento.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_01_VW_Vento.html">VW Vento <br> </a></h3>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/04_Axa-Emprendedores.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="1222899247"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">AXA <br> Emprendedores</a></h3>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/05_Soc.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="876447411"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_19_soc.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_19_soc.html">SOC <br> </a></h3>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/projects/01_Commercial/07_commercial.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="1050891056"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_07_Plata.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_07_Plata.html">Plata <br> </a></h3>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/08_Gayosso.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="839053062"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_04_Gayosso.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_04_Gayosso.html">Gayosso <br> </a></h3>
+							</div>
+						</div>
+
+						<div class="tp-portfolio-11-slider-bg slide-video-bg pt-170 pb-150 d-flex align-items-end">
+							<img class="slide-video-bg__poster" src="assets/img/01_Comerciales/01_Home/07_Powerada.jpg" alt="" aria-hidden="true">
+							<div class="slide-video-bg__video" data-vimeo="995433517"></div>
+							<div class="slide-video-bg__shade"></div>
+							<div class="tp-portfolio-11-slider-content">
+								<div class="tp-portfolio-11-slider-link">
+									<a href="Projects/commercial/rocco_comercial_05_Powerade.html">
+										<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M1 1L17 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+											<path d="M17 1V17H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										</svg>
+									</a>
+								</div>
+								<h3 class="tp-portfolio-11-slider-title"><a href="Projects/commercial/rocco_comercial_05_Powerade.html">Powerade <br> </a></h3>
+							</div>
 						</div>
 					</div>
-				</div>
 
 				<div class="dddd">
 					
@@ -303,83 +406,156 @@
 						<span class="active">01</span>
 					</div>
 					<div class="tp-portfolio-11-slider-nav-active d-none d-lg-block">
-						<div class="tp-portfolio-11-slider-nav-item p-relative">
-							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/01_Comerciales/01_Home/01_Lala_sm.jpg" alt="Lala Fresca">
-							</div>
-							<div class="tp-portfolio-11-slider-nav-content-wrap">
-								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
-									<div class="tp-portfolio-11-slider-nav-year">
-										
-									</div>
-									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_03_LalaFresca.html">Lala</a></h4>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/06_RAM_sm.jpg" alt="RAM">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_18_RAM.html">RAM</a></h4>
+										</div>
 									</div>
 								</div>
 							</div>
-						</div>
-						<div class="tp-portfolio-11-slider-nav-item p-relative">
-							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/01_Comerciales/01_Home/02_Yaris_sm.jpg" alt="Toyota GR Yaris">
-							</div>
-							<div class="tp-portfolio-11-slider-nav-content-wrap">
-								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
-									<div class="tp-portfolio-11-slider-nav-year">
-									</div>
-									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle"> Commercial</span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_06_GrYaris.html">Yaris </a></h4>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/01_Lala_sm.jpg" alt="Lala Fresca">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_03_LalaFresca.html">Lala</a></h4>
+										</div>
 									</div>
 								</div>
 							</div>
-						</div>
-						<div class="tp-portfolio-11-slider-nav-item p-relative">
-							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/01_Comerciales/01_Home/03_Vw-Vento_sm.jpg" alt="VW Vento">
-							</div>
-							<div class="tp-portfolio-11-slider-nav-content-wrap">
-								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
-									<div class="tp-portfolio-11-slider-nav-year">
-									</div>
-									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle">Commercial </span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_01_VW_Vento.html">VW Vento </a></h4>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/09_PriceTravel_sm.jpg" alt="Price Travel">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_11_PriceTravel.html">Price Travel</a></h4>
+										</div>
 									</div>
 								</div>
 							</div>
-						</div>
-						<div class="tp-portfolio-11-slider-nav-item p-relative">
-							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/01_Comerciales/01_Home/04_Axa-Emprendedores_.jpg" alt="AXA Emprendedores">
-							</div>
-							<div class="tp-portfolio-11-slider-nav-content-wrap">
-								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
-									<div class="tp-portfolio-11-slider-nav-year">
-									</div>
-									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">Axa Emprendedores</a></h4>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/02_Yaris_sm.jpg" alt="Toyota GR Yaris">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_06_GrYaris.html">GR Yaris</a></h4>
+										</div>
 									</div>
 								</div>
 							</div>
-						</div>
-						<div class="tp-portfolio-11-slider-nav-item p-relative">
-							<div class="tp-portfolio-11-slider-nav-thumb">
-								<img loading="lazy" src="assets/img/01_Comerciales/01_Home/05_Soc_sm.jpg" alt="SOC">
-							</div>
-							<div class="tp-portfolio-11-slider-nav-content-wrap">
-								<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
-									<div class="tp-portfolio-11-slider-nav-year">
-									</div>
-									<div class="tp-portfolio-11-slider-nav-tittle-box">
-										<span class="tp-portfolio-11-slider-nav-subtittle">Comercial</span>
-										<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_19_soc.html">Soc</a></h4>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/03_Vw-Vento_sm.jpg" alt="VW Vento">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_01_VW_Vento.html">VW Vento</a></h4>
+										</div>
 									</div>
 								</div>
 							</div>
-						</div>
-						
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/04_Axa-Emprendedores_.jpg" alt="AXA Emprendedores">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_20_AxaEmprendedores.html">Axa Emprendedores</a></h4>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/05_Soc_sm.jpg" alt="SOC">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_19_soc.html">SOC</a></h4>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/10_Plata_sm.jpg" alt="Plata">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_07_Plata.html">Plata</a></h4>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/08_Gayosso_sm.jpg" alt="Gayosso">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_04_Gayosso.html">Gayosso</a></h4>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tp-portfolio-11-slider-nav-item p-relative">
+								<div class="tp-portfolio-11-slider-nav-thumb">
+									<img loading="lazy" src="assets/img/01_Comerciales/01_Home/07_Powerada_sm.jpg" alt="Powerade">
+								</div>
+								<div class="tp-portfolio-11-slider-nav-content-wrap">
+									<div class="tp-portfolio-11-slider-nav-content d-flex flex-column justify-content-between">
+										<div class="tp-portfolio-11-slider-nav-year">
+										</div>
+										<div class="tp-portfolio-11-slider-nav-tittle-box">
+											<span class="tp-portfolio-11-slider-nav-subtittle">Commercial</span>
+											<h4 class="tp-portfolio-11-slider-nav-tittle"><a href="Projects/commercial/rocco_comercial_05_Powerade.html">Powerade</a></h4>
+										</div>
+									</div>
+								</div>
+							</div>
 					</div>
 				</div>
 			</div>
@@ -419,6 +595,57 @@
    <script src="assets/js/i18n.js"></script>
    <script src="assets/js/main.js"></script>
    <script src="assets/js/tp-cursor.js"></script>
+   <script src="https://player.vimeo.com/api/player.js"></script>
+   <script>
+	/* Video de fondo: solo el slide activo carga su Vimeo (muteado, loop, autoplay, desde el segundo START) */
+	(function(){
+		var START=6;
+		function load(el){
+			var f=document.createElement('iframe');
+			f.src='https://player.vimeo.com/video/'+el.getAttribute('data-vimeo')+'?background=1&autoplay=1&loop=1&muted=1&app_id=58479';
+			f.allow='autoplay; fullscreen; picture-in-picture'; f.title='Background video'; f.tabIndex=-1;
+			el.appendChild(f);
+			if(!window.Vimeo){ f.onload=function(){ el.classList.add('is-ready'); }; return; }
+			var p=new Vimeo.Player(f), jumped=false;
+			function kick(){ p.setMuted(true).catch(function(){}); p.setCurrentTime(START).catch(function(){}); p.play().catch(function(){}); }
+			p.ready().then(kick).catch(function(){ el.classList.add('is-ready'); });
+			p.on('play',function(){ el.classList.add('is-ready'); });
+			p.on('timeupdate',function(d){
+				if(d.seconds<START-0.5 && d.duration>START+1){ p.setCurrentTime(START).catch(function(){}); }
+			});
+			p.on('pause',function(){ if(el.firstChild) p.play().catch(function(){}); });
+			el._player=p;
+		}
+		function sync(){
+			var $slider=$('.tp-portfolio-11-slider-active');
+			var cur=$slider.slick('slickCurrentSlide');
+			$slider.find('.slick-slide:not(.slick-cloned) .slide-video-bg__video').each(function(){
+				var el=this, slide=$(el).closest('.slick-slide');
+				var on=slide.attr('data-slick-index')==cur;
+				if(on && !el.firstChild){ load(el); }
+				else if(!on && el.firstChild){ el.classList.remove('is-ready'); el._player=null; el.innerHTML=''; }
+			});
+		}
+		$(function(){ var $s=$('.tp-portfolio-11-slider-active'); $s.on('afterChange',sync); setTimeout(sync,300); });
+	})();
+	</script>
+
+   <script>
+	/* Scroll de rueda/trackpad: abajo = siguiente card, arriba = anterior */
+	(function(){
+		var locked=false, LOCK=1100;
+		window.addEventListener('wheel',function(e){
+			var $s=$('.tp-portfolio-11-slider-active');
+			if(!$s.length || !$s.hasClass('slick-initialized')) return;
+			var d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;
+			if(Math.abs(d)<4) return;
+			e.preventDefault();
+			if(locked) return;
+			locked=true; setTimeout(function(){ locked=false; },LOCK);
+			$s.slick(d>0?'slickNext':'slickPrev');
+		},{passive:false});
+	})();
+	</script>
 
 </body>
 

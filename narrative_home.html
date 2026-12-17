@@ -707,6 +707,23 @@
 	</script>
 
 
+   <script>
+	/* Scroll de rueda/trackpad: abajo = siguiente card, arriba = anterior */
+	(function(){
+		var locked=false, LOCK=1100;
+		window.addEventListener('wheel',function(e){
+			var $s=$('.tp-portfolio-11-slider-active');
+			if(!$s.length || !$s.hasClass('slick-initialized')) return;
+			var d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;
+			if(Math.abs(d)<4) return;
+			e.preventDefault();
+			if(locked) return;
+			locked=true; setTimeout(function(){ locked=false; },LOCK);
+			$s.slick(d>0?'slickNext':'slickPrev');
+		},{passive:false});
+	})();
+	</script>
+
 </body>
 
 </html>
